@@ -1,0 +1,19 @@
+name: Fetch stock photos
+on:
+  push:
+    paths: ["photos/queries.txt", ".github/scripts/fetch_photos.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/fetch_photos.py
+      - run: |
+          git config user.name "photo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photos
+          git commit -m "Fetch stock photos" || echo "nothing new"
+          git push
