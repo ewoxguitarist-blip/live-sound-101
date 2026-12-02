@@ -1,0 +1,62 @@
+unsplash FAIL: concert mixing console: <HTTPError 403: 'Forbidden'>
+openverse ok: concert mixing console: total 7
+unsplash FAIL: sound engineer mixing desk: <HTTPError 403: 'Forbidden'>
+openverse ok: sound engineer mixing desk: total 4
+unsplash FAIL: concert crowd stage lights: <HTTPError 403: 'Forbidden'>
+openverse ok: concert crowd stage lights: total 8
+unsplash FAIL: empty concert stage: <HTTPError 403: 'Forbidden'>
+openverse ok: empty concert stage: total 4
+unsplash FAIL: concert hall interior: <HTTPError 403: 'Forbidden'>
+openverse ok: concert hall interior: total 8
+unsplash FAIL: loudspeaker cone: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/8/83/Reflex_horn_loudspeaker_drawing.svg: <HTTPError 429: 'Too many requests (f061ab2)'>
+openverse ok: loudspeaker cone: total 8
+unsplash FAIL: line array speakers: <HTTPError 403: 'Forbidden'>
+openverse ok: line array speakers: total 0
+unsplash FAIL: modular synthesizer: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/2/28/Moog_modular_synthesizer_details_%282016-08_by_kpr2_%40pixabay_1573329%29.jpg: <HTTPError 429: 'Too many requests (f061ab2)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/7/70/Moog_modular_synthesizer_details_%282016-10-15_by_FranckinJapan_%40piabay_1748059%29.jpg: <HTTPError 429: 'Too many requests (f061ab2)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/3/3b/MARK_JENKINS%2C_LONDON_STUDIO_2005.jpg: <HTTPError 429: 'Too many requests (f061ab2)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/f/f7/Brice_Le_Blevennec.jpg: <HTTPError 429: 'Too many requests (f061ab2)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/4/4f/Portable22l.jpg: <HTTPError 429: 'Too many requests (f061ab2)'>
+openverse ok: modular synthesizer: total 8
+unsplash FAIL: reel to reel tape recorder: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/6/6d/Reel_to_reel_tape_recorder.svg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse ok: reel to reel tape recorder: total 8
+unsplash FAIL: analog synthesizer keyboard: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/5/57/Pioneer_DJM-2000_Nexus_4ch_mixer_with_color_touch_panel%2C_viewed_from_rear_%282017-04-12_%40pxhere_1390210%29.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse ok: analog synthesizer keyboard: total 8
+unsplash FAIL: vintage microphone: <HTTPError 403: 'Forbidden'>
+openverse ok: vintage microphone: total 8
+unsplash FAIL: studio microphone: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/e/e8/Silver_and_black_studio_microphone_condenser.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse ok: studio microphone: total 8
+unsplash FAIL: dynamic microphone stage: <HTTPError 403: 'Forbidden'>
+openverse ok: dynamic microphone stage: total 0
+unsplash FAIL: mixing desk faders: <HTTPError 403: 'Forbidden'>
+openverse ok: mixing desk faders: total 3
+unsplash FAIL: audio rack equipment: <HTTPError 403: 'Forbidden'>
+openverse ok: audio rack equipment: total 2
+unsplash FAIL: guitar pedals: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/3/39/GUITAR_PEDAL.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/8/8c/Fender_1000_pedal_steel.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse ok: guitar pedals: total 8
+unsplash FAIL: xlr cables: <HTTPError 403: 'Forbidden'>
+openverse ok: xlr cables: total 0
+unsplash FAIL: stage cables: <HTTPError 403: 'Forbidden'>
+openverse ok: stage cables: total 8
+unsplash FAIL: audience applause: <HTTPError 403: 'Forbidden'>
+openverse ok: audience applause: total 8
+unsplash FAIL: recording studio: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/1/1e/Mikola_Shabovich_-_in_the_sound_recording_studio_-_2007_AD.JPG: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/d/d2/Alex_Repyev_at_the_Ton-Master_recording_studio.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/6/62/Ram_Dass_Khalsa_portrait%2C_recording_guitar_in_recording_studio.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/4/47/Logo_of_M.A.R.T._%28Music_%26_Acoustic_Recording_Technologies%29%2C_a_recording_studio_based_in_Kharkiv%2C_Ukraine.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/5/55/IvAn_segoviA_in_Recording_Studio.jpg: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse ok: recording studio: total 8
+unsplash FAIL: headphones studio: <HTTPError 403: 'Forbidden'>
+openverse ok: headphones studio: total 8
+unsplash FAIL: sound wave: <HTTPError 403: 'Forbidden'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/0/0a/Sound_wave_animation.gif: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse dl fail https://upload.wikimedia.org/wikipedia/commons/2/20/Sound_wave_animation_no_labels.gif: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'>
+openverse ok: sound wave: total 8
